@@ -50,7 +50,7 @@ Then the app minted an NFT into her wallet. The new token’s visual asset and m
 Emmy sent the NFT to the city’s address. The token would anchor her streaming payment throughout the next year. She got a discounted rate because the city likes streaming money.
 
 ### Finances
-In the Filament dashboard Emmy noted that the APY (annual percentage yield) on one of her savings deposits had dropped. She decided to move the tranche to another DeFi platform her girlfriend had told her about that offered insane rates. She went to the site, logged in with her wallet, and got a message: 
+In the Filament dashboard Emmy noted that the APY (annual percentage yield – Yield is compounded while Rate is not) on one of her savings deposits had dropped. She decided to move the tranche to another DeFi platform her girlfriend had told her about that offered insane rates. She went to the site, logged in with her wallet, and got a message: 
 
 > “Welcome to our service! We just need you to do KYC.”
 
@@ -71,7 +71,7 @@ Emmy watched the produce from the farm streaming in. Not bad.
 
 Then she noticed a new token in her Filament app. It was yet another NFT. With the DeFi site logo. Oh, credentials. Nice. 
 
-Just to be sure, Emmy inspected the token. Image and metadata on IPFS? Yup. She went to the metadata URI and examined the raw JSON. The key-value pairs had hashes for values. Check. Good going guys:ok_hand: 
+Just to be sure, Emmy inspected the token. Image and metadata on IPFS? Yup. She went to the metadata URI and examined the raw JSON. The key-value pairs contained only hashes. Check. Good going guys:ok_hand: 
 
 
 
